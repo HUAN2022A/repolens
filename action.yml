@@ -16,7 +16,7 @@ inputs:
     required: false
     default: ''
   agent:
-    description: Agent flavor: generic, codex, claude-code, or cursor.
+    description: "Agent flavor: generic, codex, claude-code, or cursor."
     required: false
     default: generic
   out:
@@ -24,7 +24,7 @@ inputs:
     required: false
     default: .repolens
   output-mode:
-    description: Output mode: all, json, or markdown.
+    description: "Output mode: all, json, or markdown."
     required: false
     default: all
   max-files:
